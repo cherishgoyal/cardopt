@@ -1,0 +1,8 @@
+.vercel
+.env*
+.DS_Store
+
+# Unused local scratch files
+preview-hero.html
+prototype-cursor-fx.html
+security-emblem.png

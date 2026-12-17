@@ -1,0 +1,10 @@
+# Cardopt — Local Build & Prompt Log
+
+Timeline of the local build (`http://127.0.0.1:8741/`) before Git initialization on December 22, 2026.
+
+## 2026-12-18 (Localhost Session)
+
+- Initial interactive canvas/scroll layout imported and served locally (`localhost:8741`).
+- Pivoted from the Verdant/Snake reference to a credit card experience with pointer-tracking eyes and scroll choreography.
+- Added expanded scrolling features, tearing-dollar animations, and custom card assets (`bg-note.jpg`, `card.png`, `card-centurion.png`, `card-botanical.png`, `card-floral.png`, `card-mint.png`, `card-gold.png`).
+- Standardized cardholder name to `CHERISH GOYAL`.
