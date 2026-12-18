@@ -10,3 +10,6 @@ Timeline of the local build (`http://127.0.0.1:8741/`) before Git initialization
 - Standardized cardholder name to `CHERISH GOYAL`.
 - Added opening dragon card fire-reveal intro (`dragon-bg.jpg`).
 - Added dual-edition hero flip cards (`card-boss.png`, `card-psycho.png`) restricted to the opening hero section.
+- Expanded scroll choreography into multi-beat pinned scenes.
+- Added editorial backdrop for the engineering X-ray section (`xray-bg.jpg`).
+- Rebranded the concept from Vault to Cartopt (later renamed to Cardopt on Dec 22).
