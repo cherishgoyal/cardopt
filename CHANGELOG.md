@@ -8,3 +8,5 @@ Timeline of the local build (`http://127.0.0.1:8741/`) before Git initialization
 - Pivoted from the Verdant/Snake reference to a credit card experience with pointer-tracking eyes and scroll choreography.
 - Added expanded scrolling features, tearing-dollar animations, and custom card assets (`bg-note.jpg`, `card.png`, `card-centurion.png`, `card-botanical.png`, `card-floral.png`, `card-mint.png`, `card-gold.png`).
 - Standardized cardholder name to `CHERISH GOYAL`.
+- Added opening dragon card fire-reveal intro (`dragon-bg.jpg`).
+- Added dual-edition hero flip cards (`card-boss.png`, `card-psycho.png`) restricted to the opening hero section.
