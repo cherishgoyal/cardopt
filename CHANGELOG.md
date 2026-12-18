@@ -13,3 +13,5 @@ Timeline of the local build (`http://127.0.0.1:8741/`) before Git initialization
 - Expanded scroll choreography into multi-beat pinned scenes.
 - Added editorial backdrop for the engineering X-ray section (`xray-bg.jpg`).
 - Rebranded the concept from Vault to Cartopt (later renamed to Cardopt on Dec 22).
+- Applied sketch-calligraphy highlights across bold display text.
+- Added custom mini dragon cursor artwork (`dragon-cursor.png`) with click-activated flame effects.
