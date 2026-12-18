@@ -15,3 +15,8 @@ Timeline of the local build (`http://127.0.0.1:8741/`) before Git initialization
 - Rebranded the concept from Vault to Cartopt (later renamed to Cardopt on Dec 22).
 - Applied sketch-calligraphy highlights across bold display text.
 - Added custom mini dragon cursor artwork (`dragon-cursor.png`) with click-activated flame effects.
+- Upgraded Boss/Psycho portraits with molten cursor-tracking eyes and pointer tilt.
+- Added automatic fullscreen mode on open with `F` key toggle.
+- Replaced the Security visual with an unbranded black alligator wallet fanning five cards on scroll (`wallet-bg.jpg`, `wallet-lip.png`).
+- Added the `03a Money Talks` click-to-burn reveal over the gold `$100` note (`money-talks-cover.jpg`, `money-talks-bill.png`).
+- Tested Vercel deployment and reverted back to localhost for further iteration.
