@@ -20,3 +20,7 @@ Timeline of the local build (`http://127.0.0.1:8741/`) before Git initialization
 - Replaced the Security visual with an unbranded black alligator wallet fanning five cards on scroll (`wallet-bg.jpg`, `wallet-lip.png`).
 - Added the `03a Money Talks` click-to-burn reveal over the gold `$100` note (`money-talks-cover.jpg`, `money-talks-bill.png`).
 - Tested Vercel deployment and reverted back to localhost for further iteration.
+
+## 2026-12-19 (Localhost Session)
+
+- Expanded the vertical baroque `VENI VIDI VICI` artwork into a horizontal 16:9 footer mural (`footer-mural.jpg`) with darker contrast grading.
