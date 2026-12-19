@@ -24,3 +24,8 @@ Timeline of the local build (`http://127.0.0.1:8741/`) before Git initialization
 ## 2026-12-19 (Localhost Session)
 
 - Expanded the vertical baroque `VENI VIDI VICI` artwork into a horizontal 16:9 footer mural (`footer-mural.jpg`) with darker contrast grading.
+- Refined the charcoal, champagne-gold, and brushed-platinum palette across all sections.
+- Elevated the hero `CARDS` display typography, kicker, vault dial canvas, and flanking depth cards.
+- Simplified `03a Money Talks` into a pure borderless full-bleed burning note.
+- Shipped `v=41` performance fixes (`styles.css`, `main.js`, `index.html`) eliminating full-screen turbulence blur, animated conic rims, and redundant per-frame canvas work.
+- Exported source files for external review and refinement.
