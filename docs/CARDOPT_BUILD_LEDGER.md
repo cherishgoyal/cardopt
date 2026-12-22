@@ -73,3 +73,8 @@ Verified engineering record covering the Dec 18–22 local build milestones and 
 - **Timestamp**: `2026-12-22T15:19:58+05:30`
 - **Details**: Verified announcementDate, deadline, oldValue, and newValue diffs inside cardwatch-data.js.
 - **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-22 15:20:20] docs(suite): document Obsidian & 24K Gold CSS tokens for Card Intelligence section
+- **Timestamp**: `2026-12-22T15:20:20+05:30`
+- **Details**: Documented scoped .cw-* and .co-modal styles matching --ink, --gold-hi, Unbounded, and DM Sans.
+- **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
