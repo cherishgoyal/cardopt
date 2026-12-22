@@ -43,3 +43,8 @@ Verified engineering record covering the Dec 18–22 local build milestones and 
 - **Timestamp**: `2026-12-22T15:17:46+05:30`
 - **Details**: Verified Infinia, Diners Black, Regalia Gold, Millennia, Tata Neu, Swiggy, MoneyBack+, Marriott, Freedom visuals & audits.
 - **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-22 15:18:08] docs(cards): verify ICICI Bank 7-card catalog and Dec 15 sunset flags in Cardopt
+- **Timestamp**: `2026-12-22T15:18:08+05:30`
+- **Details**: Verified Amazon Pay, Sapphiro, Coral, Rubyx, Emeralde Private, MakeMyTrip, and HPCL Super Saver metadata.
+- **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
