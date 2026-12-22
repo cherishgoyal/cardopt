@@ -19,7 +19,7 @@
 <link rel="preload" as="image" href="card-boss.png">
 <link rel="preload" as="image" href="card-psycho.png">
 <link rel="stylesheet" href="styles.css?v=42">
-<link rel="stylesheet" href="cardwatch-suite.css?v=1">
+<link rel="stylesheet" href="cardwatch-suite.css?v=4">
 </head>
 <body>
 
@@ -30,6 +30,82 @@
 
 <div class="scroll-progress" aria-hidden="true"><i></i></div>
 
+<!-- ============ PERSISTENT CARDOPT x CARDWATCH NAVBAR ============ -->
+<div class="co-topbar is-over-hero" id="co-topbar">
+  <nav class="nav co-nav" aria-label="Primary Navigation">
+    <a class="brand" href="#overview" data-co-view="overview" aria-label="Cardopt — Overview">
+      <svg viewBox="0 0 28 28" width="24" height="24" aria-hidden="true"><path d="M4 21L13 5l4 8 7-6" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Cardopt</span>
+    </a>
+
+    <ul class="nav__links co-nav__links" id="menu">
+      <li>
+        <button type="button" class="co-nav-btn is-active" data-co-view="overview" aria-current="page">
+          <span class="co-nav-ico" aria-hidden="true">&#x2302;</span>
+          <span>Overview</span>
+        </button>
+      </li>
+      <li>
+        <button type="button" class="co-nav-btn co-nav-btn--deval" data-co-view="devaluations">
+          <span class="co-nav-ico" aria-hidden="true">&#x25C8;</span>
+          <span>Devaluations</span>
+          <span class="co-nav-badge co-nav-badge--alert" id="co-deval-badge">43</span>
+        </button>
+      </li>
+      <li>
+        <button type="button" class="co-nav-btn" data-co-view="explorer">
+          <span class="co-nav-ico" aria-hidden="true">&#x25AD;</span>
+          <span>All Cards</span>
+        </button>
+      </li>
+      <li>
+        <button type="button" class="co-nav-btn" data-co-view="compare">
+          <span class="co-nav-ico" aria-hidden="true">&#x21C6;</span>
+          <span>Compare</span>
+        </button>
+      </li>
+      <li>
+        <button type="button" class="co-nav-btn" data-co-view="tailor">
+          <span class="co-nav-ico" aria-hidden="true">&#x2699;</span>
+          <span>Tailor Card</span>
+        </button>
+      </li>
+      <li>
+        <button type="button" class="co-nav-btn" data-co-view="wallet">
+          <span class="co-nav-ico" aria-hidden="true">&#x25E7;</span>
+          <span>My Wallet</span>
+          <span class="co-nav-badge" id="co-wallet-badge">2</span>
+        </button>
+      </li>
+      <li class="co-nav-divider" aria-hidden="true"></li>
+      <li>
+        <button type="button" class="co-nav-btn co-nav-btn--flight" data-co-view="travel-intent">
+          <span class="co-nav-ico" aria-hidden="true">&#x2708;</span>
+          <span>Airplane Mode</span>
+          <span class="co-nav-tag">FLIGHTS &amp; LOUNGE</span>
+        </button>
+      </li>
+      <li>
+        <button type="button" class="co-nav-btn co-nav-btn--calc" data-co-view="calculator">
+          <span class="co-nav-ico" aria-hidden="true">&#x25CE;</span>
+          <span>Reward Points</span>
+          <span class="co-nav-tag co-nav-tag--gold">&#8377; CALC</span>
+        </button>
+      </li>
+    </ul>
+
+    <div class="nav__right co-nav__right">
+      <button type="button" class="co-nav-search-btn" id="co-global-search-btn" title="Quick Search 49 Cards (/)" aria-label="Search credit cards">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+        <span class="co-nav-search-lbl">Search</span>
+      </button>
+      <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+    </div>
+  </nav>
+</div>
+
+<!-- ============ OVERVIEW: ORIGINAL CARDOPT SCROLLING EXPERIENCE ============ -->
+<div id="co-home-view">
 <!-- ============ HERO ============ -->
 <div class="pin" id="top">
 <header class="hero">
@@ -173,23 +249,6 @@
     </div>
   </div>
   <div class="hero__shade" aria-hidden="true"></div>
-
-  <nav class="nav">
-    <a class="brand" href="#top" aria-label="Cardopt — home">
-      <svg viewBox="0 0 28 28" width="26" height="26" aria-hidden="true"><path d="M4 21L13 5l4 8 7-6" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span>Cardopt</span>
-    </a>
-    <ul class="nav__links" id="menu">
-      <li><a href="#top" aria-current="page">Home</a></li>
-      <li><a href="#security">Security</a></li>
-      <li><a href="#controls">Controls</a></li>
-      <li><a href="#tiers">Tear Cash</a></li>
-    </ul>
-    <div class="nav__right">
-      <a class="pill" href="#security">Explore<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14V2M3 7l5-5 5 5"/></svg></a>
-      <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
-    </div>
-  </nav>
 
   <h1 class="sr-only">Cardopt — Platinum Metal Credit Card</h1>
 
@@ -482,9 +541,6 @@
   </div>
 </section>
 
-<!-- ============ 07: CARDWATCH INTELLIGENCE SUITE ============ -->
-<section class="cw-suite" id="intelligence" aria-label="Card Intelligence, Compare, Tailor & Devaluations"></section>
-
 </main>
 
 <!-- ============ FOOTER ============ -->
@@ -548,10 +604,17 @@
     </div>
   </div>
 </footer>
+</div><!-- /#co-home-view -->
+
+<!-- ============ DEDICATED CARDWATCH SCREENS (OBSIDIAN x GOLD) ============ -->
+<section id="co-subview-root" class="co-subview-root" aria-live="polite" hidden></section>
+
+<!-- ============ FLOATING COMPARE + CARDOPT AI DOCK ============ -->
+<div id="co-ai-dock"></div>
 
 <div class="co-modal" id="co-card-modal"></div>
 <script src="main.js?v=42"></script>
-<script src="cardwatch-data.js?v=1"></script>
-<script src="cardwatch-suite.js?v=1"></script>
+<script src="cardwatch-data.js?v=2"></script>
+<script src="cardwatch-suite.js?v=3"></script>
 </body>
 </html>
