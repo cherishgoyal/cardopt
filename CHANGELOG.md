@@ -34,3 +34,5 @@ Timeline of the local build (`http://127.0.0.1:8741/`) before Git initialization
 
 - Deployed Cardopt to Vercel and published the repository on GitHub.
 - Renamed brand, Vercel project, GitHub repository, code copy, and `dragon-card.png` embossed lettering from `Cartopt` to `Cardopt`.
+- Added `cards/` artwork library (56 card images) and `cardwatch-data.js`.
+- Integrated Cardwatch Intelligence Suite (Section 07 `#intelligence` and `#co-card-modal`) into `index.html`, `cardwatch-suite.css`, and `cardwatch-suite.js`, and refined tab bar spacing and image decoding.

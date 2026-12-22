@@ -603,7 +603,7 @@
     return `
       <article class="cw-card">
         <div class="cw-card__art ${card.isVertical ? 'cw-card__art--vertical' : ''}" data-open-card="${esc(card.id)}">
-          <img src="${esc(card.frontImage)}" alt="${esc(card.name)}" loading="lazy">
+          <img src="${esc(card.frontImage)}" alt="${esc(card.name)}" decoding="async">
         </div>
         <div class="cw-card__badges">
           <span class="cw-card__bank">${esc(card.bank)}</span>
