@@ -1554,3 +1554,8 @@
     grid-template-columns: 1fr !important;
   }
 }
+
+/* Keep sculpted dragon cursor rendered above topbar, AI drawer, and modals */
+.dragon-cursor-canvas {
+  z-index: 9999 !important;
+}
