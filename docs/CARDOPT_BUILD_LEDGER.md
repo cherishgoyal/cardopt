@@ -38,3 +38,8 @@ Verified engineering record covering the Dec 18–22 local build milestones and 
 - **Timestamp**: `2026-12-22T15:17:24+05:30`
 - **Details**: Documented removal of heavy body feTurbulence filters and DOM animation frame gating.
 - **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-22 15:17:46] docs(cards): verify HDFC Bank 8-card WebP portfolio and SmartBuy rules in Cardopt
+- **Timestamp**: `2026-12-22T15:17:46+05:30`
+- **Details**: Verified Infinia, Diners Black, Regalia Gold, Millennia, Tata Neu, Swiggy, MoneyBack+, Marriott, Freedom visuals & audits.
+- **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
