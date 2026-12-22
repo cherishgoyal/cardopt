@@ -13,3 +13,8 @@ Verified engineering record covering the Dec 18–22 local build milestones and 
 - **Timestamp**: `2026-12-22T15:15:34+05:30`
 - **Details**: Documented SVG clip-path molten iris tracking and 180-degree hero card flip logic.
 - **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-22 15:15:56] docs(cardopt): log Dec 18 custom dragon intro fire reveal and cursor ember system
+- **Timestamp**: `2026-12-22T15:15:56+05:30`
+- **Details**: Documented fire-canvas burn intro and sculpted mini dragon pointer particles with click blasts.
+- **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
