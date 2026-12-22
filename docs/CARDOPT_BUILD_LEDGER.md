@@ -98,3 +98,8 @@ Verified engineering record covering the Dec 18–22 local build milestones and 
 - **Timestamp**: `2026-12-22T15:21:48+05:30`
 - **Details**: Documented calculateSpendJudgment scoring across salary, CIBIL, annual spend, and LTF preferences.
 - **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-22 15:22:10] docs(suite): log 0% Forex & Travel estimator and 7-category Reward Calculator
+- **Timestamp**: `2026-12-22T15:22:10+05:30`
+- **Details**: Documented 4.13% forex fee savings calculator and 7-slider monthly reward yield simulator.
+- **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
