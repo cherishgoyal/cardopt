@@ -78,3 +78,8 @@ Verified engineering record covering the Dec 18–22 local build milestones and 
 - **Timestamp**: `2026-12-22T15:20:20+05:30`
 - **Details**: Documented scoped .cw-* and .co-modal styles matching --ink, --gold-hi, Unbounded, and DM Sans.
 - **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-22 15:20:42] docs(suite): record Explorer module filters across 49 cards and 10 category chips
+- **Timestamp**: `2026-12-22T15:20:42+05:30`
+- **Details**: Documented live search, issuer dropdown, category filtering, and horizontal/vertical WebP rendering.
+- **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
