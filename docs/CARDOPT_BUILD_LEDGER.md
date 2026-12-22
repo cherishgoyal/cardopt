@@ -33,3 +33,8 @@ Verified engineering record covering the Dec 18–22 local build milestones and 
 - **Timestamp**: `2026-12-22T15:17:02+05:30`
 - **Details**: Documented tear-canvas dollar split, matrix manifesto sketch calligraphy, and 16:9 footer mural.
 - **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-22 15:17:24] docs(cardopt): log v41–v42 compositor performance cleanup and fullscreen F toggle
+- **Timestamp**: `2026-12-22T15:17:24+05:30`
+- **Details**: Documented removal of heavy body feTurbulence filters and DOM animation frame gating.
+- **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
