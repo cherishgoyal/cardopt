@@ -58,3 +58,8 @@ Verified engineering record covering the Dec 18–22 local build milestones and 
 - **Timestamp**: `2026-12-22T15:18:52+05:30`
 - **Details**: Verified Magnus, Atlas, Flipkart, Airtel, ACE, IndianOil, MY ZONE, NEO, and Kiwi RuPay datasets.
 - **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-22 15:19:14] docs(cards): verify Amex, IDFC FIRST, Kotak, HSBC, IndusInd, AU, RBL & OneCard datasets
+- **Timestamp**: `2026-12-22T15:19:14+05:30`
+- **Details**: Verified 0% forex, lounge conditions, railway lounges, and vertical WebP orientations across 16 cards.
+- **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
