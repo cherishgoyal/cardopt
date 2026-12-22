@@ -93,3 +93,8 @@ Verified engineering record covering the Dec 18–22 local build milestones and 
 - **Timestamp**: `2026-12-22T15:21:26+05:30`
 - **Details**: Documented 15-row audited comparison table synced with Explorer, Tailor, and Modal Compare toggles.
 - **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-22 15:21:48] docs(suite): record Tailor Card fee-waiver, lounge-gate, and net-yield engine
+- **Timestamp**: `2026-12-22T15:21:48+05:30`
+- **Details**: Documented calculateSpendJudgment scoring across salary, CIBIL, annual spend, and LTF preferences.
+- **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
