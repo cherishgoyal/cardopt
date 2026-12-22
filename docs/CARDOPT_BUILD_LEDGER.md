@@ -88,3 +88,8 @@ Verified engineering record covering the Dec 18–22 local build milestones and 
 - **Timestamp**: `2026-12-22T15:21:04+05:30`
 - **Details**: Documented #co-card-modal pointer tracking, 180-degree WebP card flip, and MITC dossier panels.
 - **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-22 15:21:26] docs(suite): document side-by-side 2-card Compare matrix and swap synchronization
+- **Timestamp**: `2026-12-22T15:21:26+05:30`
+- **Details**: Documented 15-row audited comparison table synced with Explorer, Tailor, and Modal Compare toggles.
+- **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
