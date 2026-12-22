@@ -18,3 +18,8 @@ Verified engineering record covering the Dec 18–22 local build milestones and 
 - **Timestamp**: `2026-12-22T15:15:56+05:30`
 - **Details**: Documented fire-canvas burn intro and sculpted mini dragon pointer particles with click blasts.
 - **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-22 15:16:18] docs(cardopt): log Security alligator wallet scroll fan and Money Talks burn physics
+- **Timestamp**: `2026-12-22T15:16:18+05:30`
+- **Details**: Documented wallet-canvas card fan and interactive fire-drag $100 note reveal in #money-talks.
+- **Author**: Cherish Goyal (`cherishgoyal754@gmail.com`)
