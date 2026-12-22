@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardopt — Platinum Credit Card</title>
+<meta name="description" content="Cardopt: tear up legacy paper cash and step into programmable platinum credit cards with real-time spend controls and global settlement.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="dragon-bg.jpg">
+<link rel="preload" as="image" href="dragon-card.png?v=19">
+<link rel="preload" as="image" href="dragon-cursor.png?v=23">
+<link rel="preload" as="image" href="wallet-bg.jpg?v=31">
+<link rel="preload" as="image" href="wallet-lip.png?v=31">
+<link rel="preload" as="image" href="money-talks-cover.jpg?v=30">
+<link rel="preload" as="image" href="money-talks-bill.png?v=30">
+<link rel="preload" as="image" href="footer-mural.jpg?v=32">
+<link rel="preload" as="image" href="card-boss.png">
+<link rel="preload" as="image" href="card-psycho.png">
+<link rel="stylesheet" href="styles.css?v=42">
+</head>
+<body>
+
+<div class="dragon-intro" aria-hidden="true">
+  <canvas class="fire-canvas"></canvas>
+</div>
+<canvas class="dragon-cursor-canvas" aria-hidden="true"></canvas>
+
+<div class="scroll-progress" aria-hidden="true"><i></i></div>
+
+<!-- ============ HERO ============ -->
+<div class="pin" id="top">
+<header class="hero">
+  <div class="stage" aria-hidden="true">
+    <!-- Scrolled world: dark gold-brushed $100 note backdrop + CARDS typography -->
+    <div class="world">
+      <img class="stage__bg-note" src="bg-note.jpg" alt="">
+      <div class="stage__glow"></div>
+      <canvas class="hero-fx" aria-hidden="true"></canvas>
+      <div class="hero-kicker" aria-hidden="true"><i></i>RESERVE EDITION · 18G MILLED PLATINUM<i></i></div>
+      <div class="word word--echo"><span>C</span><span>A</span><span>R</span><span>D</span><span>S</span></div>
+      <div class="word"><span>C</span><span>A</span><span>R</span><span>D</span><span>S</span></div>
+      <div class="word word--clean"><span>C</span><span>A</span><span>R</span><span>D</span><span>S</span></div>
+      <div class="hero-flanks" aria-hidden="true">
+        <div class="hero-flank hero-flank--l"><span></span><em></em></div>
+        <div class="hero-flank hero-flank--r"><span></span><em></em></div>
+      </div>
+    </div>
+
+    <!-- Scroll-driven 3D credit card + tearing dollar choreography canvas -->
+    <canvas class="card-reel"></canvas>
+
+    <!-- Rest & 3D flip centerpiece: Boss Edition <-> Psycho Edition overlapping CARDS with realistic eye tracking -->
+    <div class="rider">
+      <div class="hero-card-wrap">
+        <div class="hero-card">
+          <div class="hero-card__face hero-card__face--front">
+            <img class="hero-card__img" src="card-boss.png" alt="American Express Boss Edition — P. Escobar">
+            <svg class="char-eyes char-eyes--boss" viewBox="0 0 960 609" preserveAspectRatio="none">
+              <defs>
+                <clipPath id="boss-eye-l-clip">
+                  <path d="M460.0 231.0 Q469.5 225.8 478.6 230.8 Q469.5 235.4 460.0 231.0 Z"/>
+                </clipPath>
+                <clipPath id="boss-eye-r-clip">
+                  <path d="M493.4 230.9 Q502.5 225.6 511.2 230.6 Q502.5 235.2 493.4 230.9 Z"/>
+                </clipPath>
+                <radialGradient id="boss-sclera" cx="50%" cy="52%" r="62%">
+                  <stop offset="0%" stop-color="#ffb84d"/>
+                  <stop offset="48%" stop-color="#b84a06"/>
+                  <stop offset="100%" stop-color="#2b0c01"/>
+                </radialGradient>
+                <radialGradient id="char-iris" cx="46%" cy="44%" r="54%">
+                  <stop offset="0%" stop-color="#fff8d6"/>
+                  <stop offset="32%" stop-color="#ffcf4a"/>
+                  <stop offset="68%" stop-color="#ff6e08"/>
+                  <stop offset="100%" stop-color="#7a1b00"/>
+                </radialGradient>
+                <filter id="molten-bloom" x="-80%" y="-80%" width="260%" height="260%">
+                  <feGaussianBlur stdDeviation="1.5"/>
+                </filter>
+                <linearGradient id="lid-shadow" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#090401" stop-opacity=".82"/>
+                  <stop offset="34%" stop-color="#090401" stop-opacity=".22"/>
+                  <stop offset="76%" stop-color="#090401" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <g clip-path="url(#boss-eye-l-clip)">
+                <rect x="457" y="224" width="24" height="14" fill="url(#boss-sclera)"/>
+                <g class="char-eye char-eye--boss" data-cx="469.4" data-cy="230.9" data-mx="3.2" data-my="1.15" transform="translate(469.4 230.9)">
+                  <circle r="4.6" fill="#ff7300" opacity=".68" filter="url(#molten-bloom)"/>
+                  <circle r="2.95" fill="url(#char-iris)"/>
+                  <circle r="1.15" fill="#180500"/>
+                  <circle cx="-0.7" cy="-0.7" r="0.65" fill="#fffbe8" opacity=".95"/>
+                </g>
+                <rect x="457" y="224" width="24" height="14" fill="url(#lid-shadow)"/>
+              </g>
+              <g clip-path="url(#boss-eye-r-clip)">
+                <rect x="491" y="224" width="23" height="14" fill="url(#boss-sclera)"/>
+                <g class="char-eye char-eye--boss" data-cx="502.3" data-cy="230.7" data-mx="3.2" data-my="1.15" transform="translate(502.3 230.7)">
+                  <circle r="4.6" fill="#ff7300" opacity=".68" filter="url(#molten-bloom)"/>
+                  <circle r="2.95" fill="url(#char-iris)"/>
+                  <circle r="1.15" fill="#180500"/>
+                  <circle cx="-0.7" cy="-0.7" r="0.65" fill="#fffbe8" opacity=".95"/>
+                </g>
+                <rect x="491" y="224" width="23" height="14" fill="url(#lid-shadow)"/>
+              </g>
+              <path d="M460.0 231.0 Q469.5 225.8 478.6 230.8" fill="none" stroke="#090604" stroke-width="1.35" stroke-linecap="round" opacity=".9"/>
+              <path d="M493.4 230.9 Q502.5 225.6 511.2 230.6" fill="none" stroke="#090604" stroke-width="1.35" stroke-linecap="round" opacity=".9"/>
+              <path d="M460.0 231.0 Q469.5 235.4 478.6 230.8" fill="none" stroke="#241004" stroke-width=".65" stroke-linecap="round" opacity=".55"/>
+              <path d="M493.4 230.9 Q502.5 235.2 511.2 230.6" fill="none" stroke="#241004" stroke-width=".65" stroke-linecap="round" opacity=".55"/>
+            </svg>
+            <div class="hero-card__sheen"></div>
+          </div>
+          <div class="hero-card__face hero-card__face--back">
+            <img class="hero-card__img" src="card-psycho.png" alt="American Express Psycho Edition — P. Bateman">
+            <svg class="char-eyes char-eyes--psycho" viewBox="0 0 960 609" preserveAspectRatio="none">
+              <defs>
+                <clipPath id="psycho-eye-l-clip">
+                  <path d="M478.0 216.0 Q486.5 211.2 494.6 215.7 Q486.5 220.0 478.0 216.0 Z"/>
+                </clipPath>
+                <clipPath id="psycho-eye-r-clip">
+                  <path d="M510.4 214.2 Q518.5 209.2 526.6 213.8 Q518.5 218.2 510.4 214.2 Z"/>
+                </clipPath>
+                <radialGradient id="psycho-sclera-l" cx="52%" cy="50%" r="62%">
+                  <stop offset="0%" stop-color="#ffa938"/>
+                  <stop offset="52%" stop-color="#9e3904"/>
+                  <stop offset="100%" stop-color="#220801"/>
+                </radialGradient>
+                <radialGradient id="psycho-sclera-r" cx="48%" cy="50%" r="62%">
+                  <stop offset="0%" stop-color="#ffba4d"/>
+                  <stop offset="50%" stop-color="#b54705"/>
+                  <stop offset="100%" stop-color="#270a01"/>
+                </radialGradient>
+              </defs>
+              <g clip-path="url(#psycho-eye-l-clip)">
+                <rect x="476" y="209" width="21" height="14" fill="url(#psycho-sclera-l)"/>
+                <g class="char-eye char-eye--psycho" data-cx="486.3" data-cy="215.7" data-mx="3.0" data-my="1.1" transform="translate(486.3 215.7)">
+                  <circle r="4.5" fill="#ff7300" opacity=".70" filter="url(#molten-bloom)"/>
+                  <circle r="2.85" fill="url(#char-iris)"/>
+                  <circle r="1.1" fill="#180500"/>
+                  <circle cx="-0.65" cy="-0.65" r="0.6" fill="#fffbe8" opacity=".95"/>
+                </g>
+                <rect x="476" y="209" width="21" height="14" fill="url(#lid-shadow)"/>
+              </g>
+              <g clip-path="url(#psycho-eye-r-clip)">
+                <rect x="508" y="207" width="21" height="14" fill="url(#psycho-sclera-r)"/>
+                <g class="char-eye char-eye--psycho" data-cx="518.5" data-cy="213.8" data-mx="3.0" data-my="1.1" transform="translate(518.5 213.8)">
+                  <circle r="4.5" fill="#ff7300" opacity=".72" filter="url(#molten-bloom)"/>
+                  <circle r="2.85" fill="url(#char-iris)"/>
+                  <circle r="1.1" fill="#180500"/>
+                  <circle cx="-0.65" cy="-0.65" r="0.6" fill="#fffbe8" opacity=".95"/>
+                </g>
+                <rect x="508" y="207" width="21" height="14" fill="url(#lid-shadow)"/>
+              </g>
+              <path d="M478.0 216.0 Q486.5 211.2 494.6 215.7" fill="none" stroke="#080503" stroke-width="1.35" stroke-linecap="round" opacity=".92"/>
+              <path d="M510.4 214.2 Q518.5 209.2 526.6 213.8" fill="none" stroke="#080503" stroke-width="1.35" stroke-linecap="round" opacity=".92"/>
+              <path d="M478.0 216.0 Q486.5 220.0 494.6 215.7" fill="none" stroke="#241004" stroke-width=".65" stroke-linecap="round" opacity=".55"/>
+              <path d="M510.4 214.2 Q518.5 218.2 526.6 213.8" fill="none" stroke="#241004" stroke-width=".65" stroke-linecap="round" opacity=".55"/>
+            </svg>
+            <div class="hero-card__sheen"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Foreground depth glass shards that sweep across during scroll -->
+    <div class="stage__front">
+      <div class="shard shard--1"></div>
+      <div class="shard shard--2"></div>
+      <div class="shard shard--3"></div>
+    </div>
+  </div>
+  <div class="hero__shade" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="brand" href="#top" aria-label="Cardopt — home">
+      <svg viewBox="0 0 28 28" width="26" height="26" aria-hidden="true"><path d="M4 21L13 5l4 8 7-6" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Cardopt</span>
+    </a>
+    <ul class="nav__links" id="menu">
+      <li><a href="#top" aria-current="page">Home</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#controls">Controls</a></li>
+      <li><a href="#tiers">Tear Cash</a></li>
+    </ul>
+    <div class="nav__right">
+      <a class="pill" href="#security">Explore<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14V2M3 7l5-5 5 5"/></svg></a>
+      <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+    </div>
+  </nav>
+
+  <h1 class="sr-only">Cardopt — Platinum Metal Credit Card</h1>
+
+  <ol class="rail rail--right" aria-label="Sections">
+    <li class="is-active"><a href="#top">01</a></li>
+    <li><a href="#security">02</a></li>
+    <li><a href="#controls">03</a></li>
+    <li><a href="#tiers">04</a></li>
+    <li><a href="#waitlist">05</a></li>
+  </ol>
+
+  <p class="hero__lede">
+    <span class="hero__copy"><strong>Tear up paper cash.</strong> Solid platinum metal engineered with instant virtual burners, real-time spend rules, and borderless settlement.</span>
+    <span class="scroll-cue" aria-hidden="true"><b></b><small>SCROLL</small></span>
+  </p>
+
+  <div class="veil" aria-hidden="true"></div>
+
+  <!-- Mid-pin chapter 01b: Tearing Dollar + Internals -->
+  <section class="hero-chapter" id="layers" aria-label="Paper vs Metal">
+    <div class="hero-chapter__text">
+      <p class="eyebrow"><b>01b</b> Paper vs Metal</p>
+      <h2 class="grip__title">Tear past<br><em class="hl-word" data-sketch="strike">paper</em> <span class="hl-word" data-sketch="wave">cash.</span></h2>
+      <p class="body">Legacy notes tear, depreciate, and leak FX fees. Cardopt cuts past paper currency with milled platinum and encrypted rails.</p>
+    </div>
+    <dl class="hero-chapter__facts">
+      <div><dd>18 g</dd><dt>milled platinum</dt></div>
+      <div><dd>$0</dd><dt>paper FX waste</dt></div>
+    </dl>
+  </section>
+
+  <!-- Late-pin chapter 02: Architecture -->
+  <section class="grip" id="architecture" aria-label="Architecture">
+    <div class="grip__text">
+      <p class="eyebrow"><b>02</b> Architecture</p>
+      <h2 class="grip__title">Built to<br>move <span class="hl-word" data-sketch="loop">fast.</span></h2>
+      <p class="body">Four synchronized cards — platinum metal, single-use burners, gold FX rails, and real-time risk guards.</p>
+    </div>
+    <dl class="grip__facts">
+      <div><dd>0.4 ms</dd><dt>auth decision</dt></div>
+      <div><dd>180+</dd><dt>live currencies</dt></div>
+    </dl>
+  </section>
+</header>
+</div>
+
+<main>
+
+<!-- ============ SECURITY ============ -->
+<section class="profil" id="security">
+  <div class="profil__eye" aria-hidden="true">
+    <canvas class="wallet-canvas"></canvas>
+  </div>
+  <div class="wrap">
+    <p class="eyebrow reveal"><b>03</b> Security</p>
+    <h2 class="statement reveal">Brushed <em class="hl-word" data-sketch="wave">platinum</em> outside. Built like a <span class="hl-word" data-sketch="loop">firewall.</span></h2>
+    <div class="profil__grid">
+      <p class="body reveal">
+        Your card does not wait for fraud alerts after a breach — it evaluates every authorization request at the edge before funds move. Lock merchants, cap trials, and rotate credentials without reissuing metal.
+      </p>
+      <dl class="facts">
+        <div class="reveal"><dt>Auth Latency</dt><dd><span class="count" data-target="0.4" data-decimals="1">0.4</span><small> ms</small></dd></div>
+        <div class="reveal"><dt>Burner Cards</dt><dd>∞<small> instant</small></dd></div>
+        <div class="reveal"><dt>FX Markup</dt><dd><span class="count" data-target="0.00" data-decimals="2">0.00</span><small> %</small></dd></div>
+        <div class="reveal"><dt>Cardopt Standard</dt><dd><span class="count" data-target="256" data-decimals="0">256</span><small>-bit EMV</small></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03A: MONEY TALKS — SEAMLESS DRAGON FIRE REVEAL ============ -->
+<section class="money-talks" id="money-talks" aria-label="Money Talks — click and drag dragon flame to burn through the paper and reveal the gold $100 note">
+  <div class="money-stage" id="money-stage">
+    <canvas class="money-canvas" id="money-canvas"></canvas>
+  </div>
+</section>
+
+<!-- ============ 03B: PINNED 3D X-RAY EXPLODED LAYERS ============ -->
+<section class="xray-pin" id="anatomy" aria-label="Card internal anatomy">
+  <div class="xray-pin__sticky">
+    <img class="xray__bg" src="xray-bg.jpg?v=19" alt="" loading="lazy" aria-hidden="true">
+    <div class="xray__scrim" aria-hidden="true"></div>
+    <canvas class="xray-canvas" aria-hidden="true"></canvas>
+    <div class="wrap xray-pin__ui">
+      <div class="xray-pin__left">
+        <p class="eyebrow"><b>03b</b> Engineering</p>
+        <h2 class="statement">Four <em class="hl-word" data-sketch="wave">forged</em> layers.<br>Zero <em class="hl-word" data-sketch="strike">plastic.</em></h2>
+        <p class="body">Scroll to split the brushed titanium core, winding gold NFC antenna, and 256-bit EMV enclave apart in 3D space.</p>
+      </div>
+      <ol class="xray-layers" aria-label="Internal card layers">
+        <li data-xray="0"><span>01</span><div><strong>Brushed Titanium Shell</strong><small>18g CNC-milled chassis</small></div></li>
+        <li data-xray="1"><span>02</span><div><strong>24K Gold NFC Loop</strong><small>13.56 MHz omnidirectional coil</small></div></li>
+        <li data-xray="2"><span>03</span><div><strong>256-Bit EMV Core</strong><small>Isolated hardware signer</small></div></li>
+        <li data-xray="3"><span>04</span><div><strong>Laser-Etched Armor</strong><small>Micro-guilloché anti-skimmer plate</small></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTROLS (STICKY SCROLL STACK) ============ -->
+<section class="perch" id="controls">
+  <div class="wrap perch__layout">
+    <div class="perch__visual">
+      <div class="stack-stage" aria-label="Interactive layered credit card security stack">
+        <div class="stack-card stack-card--base" data-layer="C">
+          <img class="stack-card__img" src="card-centurion.png" alt="Centurion Black Card">
+          <div class="stack-card__overlay">
+            <span class="stack-card__tag">GEO &amp; MERCHANT RULES</span>
+            <span class="geo-dot"><i></i>LIVE GPS</span>
+          </div>
+        </div>
+        <div class="stack-card stack-card--mid" data-layer="B">
+          <img class="stack-card__img" src="card-gold.png" alt="American Express Gold Card">
+          <div class="stack-card__overlay stack-card__overlay--bottom">
+            <div class="cap-meter">
+              <div class="cap-meter__bar"><i></i></div>
+              <span class="stack-card__limit">BURNER #09 · $250 CAP</span>
+            </div>
+          </div>
+        </div>
+        <div class="stack-card stack-card--top" data-layer="A">
+          <img class="stack-card__img" src="card-botanical.png" alt="American Express Botanical Black Card">
+          <div class="stack-card__overlay">
+            <span class="stack-card__tag">DYNAMIC PROTECT</span>
+            <span class="cvv-badge">CVV <strong id="live-cvv">842</strong></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="perch__content">
+      <div class="perch__text reveal">
+        <p class="eyebrow"><b>04</b> Controls</p>
+        <h2 class="statement">Built to <em class="hl-word" data-sketch="wave">block</em> threats in real <span class="hl-word" data-sketch="loop">time.</span></h2>
+      </div>
+      <ol class="features">
+        <li class="feature-item is-lit" data-layer="A">
+          <span>A</span>
+          <div><h3>Dynamic CVV</h3><p>The security code rotates automatically every hour in-app — rendering leaked card snapshots useless.</p></div>
+        </li>
+        <li class="feature-item" data-layer="B">
+          <span>B</span>
+          <div><h3>Single-use burners</h3><p>Generate disposable virtual cards for free trials or untrusted checkouts with strict per-charge limits.</p></div>
+        </li>
+        <li class="feature-item" data-layer="C">
+          <span>C</span>
+          <div><h3>Merchant &amp; geo locks</h3><p>Restrict spending by merchant category, currency, or live device GPS so an off-region swipe fails instantly.</p></div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04B: PINNED TAP-TO-PAY GLOBAL TERMINAL ============ -->
+<section class="tap-pin" id="global" aria-label="Global contactless settlement">
+  <div class="tap-pin__sticky">
+    <canvas class="tap-canvas" aria-hidden="true"></canvas>
+    <div class="wrap tap-pin__ui">
+      <div class="tap-pin__head">
+        <p class="eyebrow"><b>04b</b> Borderless Tap</p>
+        <h2 class="statement"><em class="hl-word" data-sketch="wave">One</em> tap.<br><span class="hl-word" data-sketch="loop">180+</span> currencies.</h2>
+        <p class="body">Scroll to tap across global rails with live zero-spread FX conversion settled in 0.4 milliseconds.</p>
+      </div>
+      <ul class="tap-feed" aria-label="Live global authorizations">
+        <li data-tap="0"><b>LONDON</b><span>£420.00 · 0.00% FX</span></li>
+        <li data-tap="1"><b>ZURICH</b><span>CHF 890 · SETTLED</span></li>
+        <li data-tap="2"><b>TOKYO</b><span>¥64,000 · 0.4 ms</span></li>
+        <li data-tap="3"><b>SINGAPORE</b><span>S$520.00 · BURNER</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEAR DOLLAR -> REVEAL PLATINUM CARD ============ -->
+<section class="farve" id="tiers">
+  <div class="wrap farve__layout">
+    <div class="farve__text">
+      <p class="eyebrow reveal"><b>05</b> Tear Cash</p>
+      <h2 class="h2 reveal">Tear <em class="hl-word" data-sketch="strike">paper.</em><br>Tap <span class="hl-word" data-sketch="loop">platinum.</span></h2>
+      <p class="body reveal">
+        Scroll to rip the gold-brushed paper $100 bill in half and unveil your Platinum card — or click the bill to tear and reset it live with flying gold &amp; silver fibers.
+      </p>
+      <div class="tear-actions reveal">
+        <button class="tear-btn" type="button" id="tear-trigger">
+          <span>Tear Dollar</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+      <div class="shift" role="img" aria-label="Transition from paper dollar to instant virtual card and platinum metal">
+        <div class="shift__bar"><i class="shift__fill"></i></div>
+        <ul>
+          <li class="is-on"><b>0 sec.</b>Rip paper</li>
+          <li><b>1 tap</b>Wallet active</li>
+          <li><b>48 hrs</b>Platinum ships</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="farve__stage">
+      <canvas class="tear-canvas" aria-label="Interactive tearing dollar bill revealing the Platinum credit card"></canvas>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SCROLL GALLERY ============ -->
+<section class="gallery" aria-label="Card modes gallery">
+  <div class="manifesto">
+    <canvas class="matrix-canvas" aria-hidden="true"></canvas>
+    <div class="manifesto__fade" aria-hidden="true"></div>
+    <div class="wrap manifesto__inner">
+      <p class="eyebrow reveal"><b>06</b> Modes</p>
+
+      <!-- Floating sketchy card-dart doodle -->
+      <svg class="doodle doodle--dart" viewBox="0 0 96 76" aria-hidden="true">
+        <path class="sketch-path" d="M8 62 Q22 46 38 40 Q46 36 52 26" fill="none" stroke="rgba(212, 175, 55, .75)" stroke-width="2" stroke-dasharray="4 5" stroke-linecap="round"/>
+        <path class="sketch-path" d="M56 12 L84 6 L72 34 L65 24 L56 12 Z M65 24 L84 6" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      </svg>
+
+      <div class="manifesto__stage">
+        <span class="manifesto__kicker">BEYOND LEGACY PLASTIC</span>
+        <h2 class="manifesto__headline">
+          <span class="manifesto__big">
+            CA<span class="manifesto__loop-wrap">PITAL<svg class="sketch sketch--loop" viewBox="0 0 420 140" preserveAspectRatio="none" aria-hidden="true"><path class="sketch-path" d="M28 76 C12 36, 98 12, 224 16 C356 20, 412 52, 404 82 C394 114, 294 128, 174 124 C56 120, 6 94, 18 64 C32 32, 148 18, 286 24 C368 28, 398 54, 386 78" fill="none" stroke="#f2da83" stroke-width="2.6" stroke-linecap="round"/></svg></span>
+          </span>
+          <span class="manifesto__sub">
+            <span class="m-word m-word--tap">TAP<svg class="sketch sketch--wave" viewBox="0 0 180 24" preserveAspectRatio="none" aria-hidden="true"><path class="sketch-path" d="M4 14 Q26 4 48 13 T92 12 T136 13 T176 11" fill="none" stroke="#f2da83" stroke-width="3.2" stroke-linecap="round"/></svg></span>
+            <span class="m-word m-word--fees"><svg class="sketch sketch--caret" viewBox="0 0 60 24" aria-hidden="true"><path class="sketch-path" d="M6 18 L18 6 L30 16 L46 6 L54 12" fill="none" stroke="#f2da83" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>FEES<svg class="sketch sketch--strike" viewBox="0 0 220 44" preserveAspectRatio="none" aria-hidden="true"><path class="sketch-path" d="M4 26 Q110 18 216 14 M14 34 Q120 24 210 22" fill="none" stroke="#f2da83" stroke-width="4" stroke-linecap="round"/></svg></span>
+            <span class="m-word m-word--settle">SETTLE.</span>
+          </span>
+        </h2>
+      </div>
+
+      <!-- Bottom-right chip doodle + pointer down into card rails -->
+      <div class="doodle doodle--chip" aria-hidden="true">
+        <svg viewBox="0 0 68 54" width="60" height="48">
+          <rect x="8" y="8" width="52" height="36" rx="7" fill="#0d0e11" stroke="#ffffff" stroke-width="2.2"/>
+          <path d="M18 16 H26 V32 H18 M42 16 H50 V32 H42 M26 24 H42" fill="none" stroke="#f2da83" stroke-width="2" stroke-linecap="round"/>
+          <path d="M6 46 H62" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <div class="doodle__note">
+          <span>0.4ms edge!</span>
+          <svg viewBox="0 0 46 34" width="42" height="30"><path class="sketch-path" d="M4 6 Q26 6 38 26 M26 25 L39 27 L38 14" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="gallery__track gallery__track--top">
+    <article class="mode-card">
+      <img src="card-gold.png" alt="American Express Gold Card" loading="lazy">
+      <div class="mode-card__cap"><span>GOLD REWARDS</span><strong>5× Global Travel</strong></div>
+    </article>
+    <article class="mode-card">
+      <img src="card-botanical.png" alt="American Express Botanical Black Card" loading="lazy">
+      <div class="mode-card__cap"><span>CARBON EDITION</span><strong>Dynamic CVV Guard</strong></div>
+    </article>
+    <article class="mode-card">
+      <img src="card-floral.png" alt="American Express Floral Platinum Card" loading="lazy">
+      <div class="mode-card__cap"><span>BOTANICAL PLATINUM</span><strong>0.00% FX Markup</strong></div>
+    </article>
+    <article class="mode-card">
+      <img src="card-mint.png" alt="American Express Mint Card" loading="lazy">
+      <div class="mode-card__cap"><span>MINT EDITION</span><strong>Instant Burners</strong></div>
+    </article>
+    <article class="mode-card">
+      <img src="card-centurion.png" alt="American Express Centurion Black Card" loading="lazy">
+      <div class="mode-card__cap"><span>CENTURION RESERVE</span><strong>1,400+ Lounges</strong></div>
+    </article>
+  </div>
+  <div class="gallery__track gallery__track--bot">
+    <article class="mode-card">
+      <img src="card-mint.png" alt="American Express Mint Card" loading="lazy">
+      <div class="mode-card__cap"><span>TEAM RAILS</span><strong>Instant Limits</strong></div>
+    </article>
+    <article class="mode-card">
+      <img src="card-centurion.png" alt="American Express Centurion Black Card" loading="lazy">
+      <div class="mode-card__cap"><span>CONCIERGE DESK</span><strong>24/7 Priority</strong></div>
+    </article>
+    <article class="mode-card">
+      <img src="card.png" alt="American Express Platinum Card" loading="lazy">
+      <div class="mode-card__cap"><span>PLATINUM CORE</span><strong>0.4 ms Edge Auth</strong></div>
+    </article>
+    <article class="mode-card">
+      <img src="card-gold.png" alt="American Express Gold Card" loading="lazy">
+      <div class="mode-card__cap"><span>PANIC FREEZE</span><strong>0.2 s Tap Lock</strong></div>
+    </article>
+    <article class="mode-card">
+      <img src="card-floral.png" alt="American Express Floral Platinum Card" loading="lazy">
+      <div class="mode-card__cap"><span>ZERO BORDERS</span><strong>180+ Currencies</strong></div>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot" id="waitlist">
+  <div class="foot__top">
+    <img class="foot__note" src="footer-mural.jpg?v=32" alt="" aria-hidden="true">
+    <canvas class="foot__bg" aria-hidden="true"></canvas>
+    <div class="foot__shade" aria-hidden="true"></div>
+    <div class="wrap foot__cta">
+      <h2 class="foot__title reveal"><em class="hl-word" data-sketch="wave">Reserve</em> your Platinum card. Early access opens <span class="hl-word" data-sketch="loop">weekly.</span></h2>
+      <div class="foot__actions">
+        <form class="signup">
+          <input type="email" name="email" placeholder="E-mail" aria-label="E-mail address" autocomplete="email" required>
+          <button type="submit" aria-label="Request invite"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+        </form>
+        <a class="foot__contact" href="mailto:hello@cardopt.example">Contact us
+          <i><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></i>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="foot__panel">
+    <div class="wrap foot__grid">
+      <div class="foot__brand">
+        <a class="brand" href="#top" aria-label="Cardopt — back to top">
+          <svg viewBox="0 0 28 28" width="26" height="26" aria-hidden="true"><path d="M4 21L13 5l4 8 7-6" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Cardopt</span>
+        </a>
+        <p>Platinum metal credit cards, instant burner cards, and zero-FX global spending built for absolute control.</p>
+      </div>
+      <nav aria-label="Explore">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#controls">Controls</a></li>
+          <li><a href="#tiers">Tear Cash</a></li>
+          <li><a href="#top">Back to top</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Platform">
+        <h3>Platform</h3>
+        <ul>
+          <li><a href="#security">Edge risk guard</a></li>
+          <li><a href="#controls">Dynamic CVV</a></li>
+          <li><a href="#tiers">Tearing dollar demo</a></li>
+          <li><a href="#waitlist">Early access</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:hello@cardopt.example">hello@cardopt.example</a></li>
+          <li>San Francisco · London · Singapore</li>
+          <li>EMV · PCI-DSS Level 1</li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap foot__legal">
+      <span>© 2026 Cardopt Card</span>
+      <span>Interactive credit card concept · Charcoal, gold &amp; platinum design.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js?v=42"></script>
+</body>
+</html>

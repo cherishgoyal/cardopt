@@ -29,3 +29,8 @@ Timeline of the local build (`http://127.0.0.1:8741/`) before Git initialization
 - Simplified `03a Money Talks` into a pure borderless full-bleed burning note.
 - Shipped `v=41` performance fixes (`styles.css`, `main.js`, `index.html`) eliminating full-screen turbulence blur, animated conic rims, and redundant per-frame canvas work.
 - Exported source files for external review and refinement.
+
+## 2026-12-22 (Deployment, GitHub & Rename)
+
+- Deployed Cardopt to Vercel and published the repository on GitHub.
+- Renamed brand, Vercel project, GitHub repository, code copy, and `dragon-card.png` embossed lettering from `Cartopt` to `Cardopt`.
